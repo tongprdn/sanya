@@ -1,0 +1,28 @@
+[project]
+name = "sanya"
+version = "0.1.0"
+description = "AI-powered Thai legal document assistant"
+requires-python = ">=3.12"
+dependencies = [
+    "reflex>=0.6.0",
+    "openai>=1.0.0",
+    "supabase>=2.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "pymupdf>=1.24.0",
+    "google-cloud-vision>=3.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.4.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
